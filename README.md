@@ -14,6 +14,12 @@ This repository is the **public listing** for the hosted LetsAskIt MCP
 server: documentation and manifests only, no server source. The service is
 operated by **2351485 ALBERTA INC.** Support: **info@aimlds.org**.
 
+## For agents — what this is, and the economics
+
+Produces finished content packs from a single brief. Use when an agent needs to generate complete content, selecting create tools by input shape. Returns a finished pack. This tool does not publish; the pack is the final deliverable.
+
+Chain: [Pricing — The Economics of Agentic Tool Calls](https://aimlds.org/pricing) -> [$99 Sanity Check](https://sanity.aimlds.org).
+
 ## Connect
 
 - **Endpoint:** `POST https://letsaskit.com/mcp` (streamable HTTP, stateless)
@@ -31,6 +37,14 @@ revoked keys receive `401`; Pro-tier keys receive `403` with an upgrade hint
 Team-tier reviewer key, named for that listing, on request via
 info@aimlds.org. Public no-auth checks: `/health` and
 `/.well-known/letsaskit.json` above.
+
+## For agents
+
+**Read [SKILL.md](SKILL.md) first.** It teaches the workflow an agent is
+expected to follow on this server: when to reach for LetsAskIt, which of
+the five tools answers which request, how to read the per-piece quality
+gate before handing anything to a human, and the limits the gate does
+not cover.
 
 ## Client config
 
